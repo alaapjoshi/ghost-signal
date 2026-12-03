@@ -1,0 +1,12 @@
+{
+  "name": "run-tests-on-save",
+  "description": "Run the test suite whenever a source file under src/ is saved.",
+  "trigger": "postToolUse",
+  "matcher": "write",
+  "action": {
+    "type": "command",
+    "command": "npm test"
+  },
+  "timeout": 60,
+  "enabled": true
+}
