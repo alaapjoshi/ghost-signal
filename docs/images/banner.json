@@ -1,0 +1,12 @@
+{
+  "title": "Ghost Signal",
+  "eyebrow": "Kiroween 2026 · Resurrection",
+  "tagline": "A terminal exhibit where visitors piece together a lost TV broadcast from two recordings.",
+  "chips": ["JavaScript", "Node.js 20+"],
+  "accent": "#76DEFB",
+  "stats": [
+    ["3", "Playable pages"],
+    ["1,200", "Recovery cases"],
+    ["15", "Passing tests"]
+  ]
+}
